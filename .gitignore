@@ -1,0 +1,10 @@
+# Datos privados de usuarios
+usuarios.xlsx
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# ChromeDriver local
+chromedriver.exe
